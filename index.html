@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .nav-bar{
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            height: 70px;
+            position: sticky;
+           /* justify-content: space-between; */
+           background-color: bisque;
+           padding-top: 10px;
+
+
+          
+        }
+        .logo{
+            display: flex;
+            padding-left: 20px;
+            padding-right: 500px;
+            justify-content: left;
+        }
+        .actions{
+            display: flex;
+            gap: 50px;
+           justify-content: center;
+        
+        }
+
+    </style> -->
+    <style>
+        body{
+            
+            background-color: #f5f6fa;
+            color: #222f3e;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            width: auto;
+        }
+        .nav-bar{
+            display: flex;
+            
+            height: 80px;
+           background-color: #4078c0;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            z-index: 1000;
+            top: 0;
+
+        }
+        .logo{
+            color: #f7b731;
+            font-weight: bold;
+            font-size: 2rem;
+            padding-left: 30px;
+        }
+        .nav-links {
+            display: flex;
+            /* justify-content: center; */
+            padding-right: 500px;
+            gap: 50px;
+        }
+        .nav-links a{
+            color: aliceblue;
+            text-decoration: none;
+            transition: color 2s ease;
+        }
+        .nav-links a:hover{
+            color:black
+        }
+        .home-page{
+            display: flex;
+            flex-direction: column;
+            padding-top: 20px;
+            height: 500px;
+            text-align: center;
+            padding-top: 100px;
+           background: linear-gradient(to bottom,#4078c0,#30609e );
+            
+
+        }
+        .about-me{
+            display: flex;
+            flex-direction: column;
+            height: 500px;
+            padding-top: 100px;
+            
+            text-align: center;
+             background: linear-gradient(to bottom,#30609e,#7c94b1);
+        }
+        .my-Skill{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+             background: linear-gradient(to bottom,#7c94b1,#9299a1);
+             height: 500px;
+            
+        }
+        .tskills li{
+            font-size: 20px;
+            transition: font-size 1s ease,color 1s ease;
+        }
+         .pskills li{
+            font-size: 20px;
+            transition: font-size 1s ease,color 1s ease;
+        }
+        .tskills li:hover{
+            font-size: 25px;
+            color: black;
+        }
+        .pskills li:hover{
+            font-size: 25px;
+            color: black;
+        }
+        .contact-me{
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(to bottom,#9299a1,#929394);
+            height: 150px;
+            text-align: center;
+        }
+        .container{
+            display: flex;
+            padding-top: 30px;
+            justify-content: space-around;
+        }
+        .li-items a{
+            text-decoration: none;
+            font-size: 20px;
+            color: #425261;
+        }
+        
+       
+        
+
+    </style>
+    <!-- <style>
+        *{
+
+        }
+    </style> -->
+
+</head>
+<body>
+    <nav class="nav-bar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links" type="none">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li> 
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="home-page" id="home">
+        <h2>Hi, I’m Vikram Reddy 👋</h2>
+        <br>
+        <p>I’m a Full-Stack Developer who loves turning ideas into applications</p>
+    </section>
+    <!-- <section class="home-page" id="about">
+        <h2>Vikram Reddy</h2>
+        <pre style="font-style: italic;">
+        Vikram Reddy is very good boy
+             Vikram Reddy is very good
+        </pre>
+        
+    </section> -->
+        
+    <section class="about-me" id="about">
+        <h2>About me</h2>
+        <br>
+        <p>
+   I’m a Computer Science student passionate about backend development, 
+   Java, and building real-world applications. I enjoy problem-solving 
+   and constantly learning new technologies.
+</p>
+<p>
+   My focus areas are Java, Spring Boot, MySQL, and REST APIs. 
+   I also experiment with frontend tools like HTML, CSS, and JavaScript 
+   to build full-stack projects.
+</p>
+
+    </section>
+
+
+    <section class="my-Skill" id="skills">
+        <div class="tech-skill">
+            <h2>Tecnical Skills</h2>
+            <br>
+            <!-- <ul class="tskills">
+                <li type="none">Java</li>
+                <li type="none">Web development</li>
+                <li type="none">Cloud Computing</li>
+                <li type="none">Blockchain</li>
+            </ul> -->
+            <ul class="tskills">
+             <li type="none">Java <i class="fa-brands fa-java"></i></li>
+    <li type="none">Web Development <i class="fa-solid fa-code"></i></li>
+    <li type="none">Cloud Computing <i class="fa-solid fa-cloud"></i></li>
+    <li type="none">Blockchain <i class="fa-brands fa-bitcoin"></i></li>
+    </ul>
+        </div>
+         <div class="skill">
+             <h2>Professional Skills</h2>
+             <br>
+            <!-- <ul class="pskills">
+                <li type="none">Strong Communcation</li>
+                <li type="none">Problem Solving</li>
+                <li type="none">Team Player</li>
+                <li type="none">Eager to learn new tech</li>
+            </ul> -->
+            <ul class="pskills">
+             <li type="none">Strong Communication <i class="fa-solid fa-comments"></i></li>
+    <li type="none">Problem Solving <i class="fa-solid fa-lightbulb"></i></li>
+    <li type="none">Team Player <i class="fa-solid fa-users"></i></li>
+    <li type="none">Eager to Learn New Tech <i class="fa-solid fa-graduation-cap"></i></li>
+    </ul class="pskills">
+        </div>
+    </section>
+    <section class="contact-me" id="contact">
+        <h2>You Can Contact Me Here</h2>
+        <ul class="container" type="none">
+            <li class="li-items"><a href="https://github.com/vikramreddykondeti">Start Working with me <i class="fa-brands fa-github"></i></a></li>
+            <li class="li-items"><a href="https://www.linkedin.com/in/vikramreddy-kondeti-9a2874269/">Connect me in <i class="fa-brands fa-linkedin"></i></a></li>
+            <li class="li-items"><a href="https://mail.google.com/mail/u/0/#inbox">Get in touch <i class="fa-solid fa-square-envelope"></i></a></li>
+        </ul>
+    </section>
+
+</body>
+</html>
